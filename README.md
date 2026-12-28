@@ -12,18 +12,19 @@
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/3D_Portfolio-sourish--senapati.vercel.app-F59E0B?style=flat-square&logo=vercel&logoColor=white)](https://sourish-senapati.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sourish_Senapati-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sourish-senapati-0aba921b1)
 [![Email JU](https://img.shields.io/badge/Academic_Email-JU_Chemical-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sourishs.chem.ug@jadavpuruniversity.in)
 [![Personal Email](https://img.shields.io/badge/Direct_Email-sourishsenapati791%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sourishsenapati791@gmail.com)
-[![Tinkercad](https://img.shields.io/badge/CAD-Tinkercad_Skids-FF6D00?style=flat-square&logo=autodesk&logoColor=white)](https://www.tinkercad.com/users/SourishSenapati)
-[![GitHub Repos](https://img.shields.io/badge/GitHub-33_Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SourishSenapati?tab=repositories)
+[![GitHub Repos](https://img.shields.io/badge/GitHub-36_Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SourishSenapati?tab=repositories)
 
 </div>
 
 <div align="center">
 
-**Department of Chemical Engineering, Jadavpur University (Class of 2027)**  
-*Official Siemens Student Ambassador (Expert Tier) | Former Plant Intern at Berger Paints India | Published Researcher in Green Hydrogen ML*
+**Department of Chemical Engineering, Jadavpur University (Class of 2027, CGPA: 7.01/10.0)**  
+*Official Siemens Student Ambassador (Expert Tier) | Former Technical In-Plant Trainee at Berger Paints India (Rishra) | IIT Bombay Techfest AI Finalist*  
+**Live Interactive 1:1 3D Chemical Complexes & Engineering Solvers:** [sourish-senapati.vercel.app](https://sourish-senapati.vercel.app)
 
 </div>
 
@@ -65,23 +66,26 @@ Engineering work is organized into three distinct, mutually reinforcing employme
 ```
 INDUSTRIAL PROBLEM SCOPE
   ├── Track A: Process & Engineering Systems (Primary Identity)
+  │     ├── CYKLOPSI-200: 200 TPD Triple-Effect Falling-Film Caustic Evaporator (3D Factory CAD)
+  │     ├── FinnoAQ-15T: 15 TPD Fluid-Bed Dryer & Triple-Effect ZLD Plant (605-Mesh 3D Twin)
   │     ├── GreenH2-ML-DT: 100 TPD PEM Electrolyser Balance of Plant & 350-bar Compression
+  │     ├── CT2-Refinery-Suite: CDU/VDU, FCC/Coker, Hydrotreater/Claus, Syngas/FT & Biorefinery
   │     ├── UF-Membrane-Design: Darcy Flux & Resistance-in-Series Boundary Layer Modeling
-  │     ├── AlcheMeal-AI: Non-Isothermal CSTR Mass and Thermal Balances
   │     ├── RADORDENA / InnoSortRecycle: Hydrometallurgical Battery Mineral Extraction
-  │     ├── Berger-Paints-Operations: Plant-Scale Non-Newtonian Fluid Rheology & Dispersion
-  │     ├── Heat-Exchanger-Pinch: Linnhoff Problem Table Algorithm for Minimum Utilities
-  │     └── Distillation-Hydraulics: McCabe-Thiele & Fair's Flooding Velocity Envelopes
+  │     ├── Berger-Paints-Operations: Plant-Scale Non-Newtonian Fluid Rheology, 260C Loops & ETP
+  │     └── Heat-Exchanger-Pinch & Distillation-Hydraulics: Linnhoff Pinch & Fair Flooding
   │
   ├── Track B: Industrial AI & Automation (Differentiator)
+  │     ├── OPEN-STEEL (OpenSteel-L2): HiGHS MILP, Crank-Nicolson PDE & Read-Only OPC-UA/Modbus
+  │     ├── ADVEKT: 60-Tool CAE/CAD/CFD MCP Server & Process Automation Suite
   │     ├── VectorSense: Multi-Modal Gas Detection with ROS2, OPC-UA & PINN Filtering
   │     ├── Dual-Node-SIS-IEC61511: Segregated BPCS/SIF with 1oo2/2oo3 SIL-3 Logic
-  │     ├── Siemens-STARCCM-DigitalTwin: Polyhedral Meshing & SST k-omega Turbulence CFD
-  │     └── Morphaeon: Generative Parametric Skid Synthesis under Stress Constraints
+  │     └── Siemens-STARCCM-DigitalTwin: 2.8M-Cell Polyhedral Mesh & SST k-omega CHT CFD
   │
   └── Track C: Applied Scientific AI & Computing
+        ├── MBERCINDER: DENV-2 NS2B-NS3 Dual-FF RBFE Pipeline & Lean 4.36 Cycle Proofs
         ├── Kinexica: Stiff ODE Reaction Kinetics Solver (Radau IIA / LSODA)
-        ├── CODA-NS: Neuro-Symbolic Safety Engine with First-Order Logic Verification
+        ├── RAEBYES & CODA-NS: Deterministic Circuit Breaker & Neuro-Symbolic Safety Kernel
         ├── NeuroPrep-AI: Low-Latency Technical Evaluation Engine (IIT Bombay Finalist)
         └── NexusQ: Neo4j GraphRAG Curriculum Reasoning & MPS Tensor Networks
 ```
@@ -200,6 +204,9 @@ In compliance with strict engineering discipline, all claims and performance met
 | Repository / System | Primary Track | Engineering Scope | Evidence Tier | Defensibility & Verification Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | **Berger-Paints-Operations** | Track A | High-speed pigment dispersion, power number $N_p$, Casson fluid rheology, and ETP operations. | `Tier 7: Plant-Validated` | Validated during official manufacturing plant internship at Berger Paints India (Rishra Works). Measured data from production vessels. |
+| **CYKLOPSI & FinnoAQ 3D Factories** | Track A | 200 TPD triple-effect NaOH falling-film evaporator & 15 TPD dryer/ZLD plant (1:1 Three.js/GLTF-Draco CAD). | `Tier 5: CAD & Process Design` | Full 1:1 3D assemblies (`2,358` & `605` meshes) live at [sourish-senapati.vercel.app](https://sourish-senapati.vercel.app/plants?plant=cyklopsi-caustic-200tpd). |
+| **OPEN-STEEL (OpenSteel-L2)** | Track B | Steelworks Level-2 HiGHS MILP, Crank-Nicolson conduction PDE, read-only OPC-UA/Modbus & SHA-256 SQLite audit ledger. | `Tier 1: Implemented & Tier 2: Tested Locally` | Open-source clean-room Level-2 suite with deterministic safety gating ([OPEN-STEEL](https://github.com/SourishSenapati/OPEN-STEEL)). |
+| **MBERCINDER** | Track C | Alchemical relative binding free energy (`DENV-2 NS2B-NS3`) with OpenMM/PyMBAR & Lean 4.36 cycle invariants. | `Tier 1: Implemented & Formal Invariants` | Formal Lean 4.36 conservation proofs paired with CUDA/PyMBAR estimation ([MBERCINDER](https://github.com/SourishSenapati/MBERCINDER)). |
 | **GreenH2-ML-DT** | Track A | 100 TPD PEM balance of plant, 350-bar compression, Butler-Volmer overpotentials, and catalyst ML. | `Tier 3: Synthetic-Data Benchmark & Tier 5: CAD Design` | First-principles BoP and thermodynamic sizing are mathematically deterministic. High-current degradation models are benchmarked against synthetic galvanostatic cycles (demarcated explicitly). |
 | **UF-Membrane-Design** | Track A | Hollow-fiber ultrafiltration module sizing, Darcy flux decay, and concentration polarization layer. | `Tier 1: Implemented & Tier 6: Preliminary Verification` | Resistance-in-series boundary model derived from first principles; validated against published industrial membrane filtration datasets. |
 | **AlcheMeal-AI** | Track A | Non-isothermal CSTR mass/thermal differential balance equations and reaction rate kinetics. | `Tier 1: Implemented & Tier 2: Tested Locally` | Solved using SciPy ODE integrators. Transient runaways and steady-state operating envelopes verified locally. |
@@ -246,6 +253,7 @@ In compliance with strict engineering discipline, all claims and performance met
 
 ## Verified Contact Channels
 
+- **Live 3D Plant & Engineering Portfolio**: [sourish-senapati.vercel.app](https://sourish-senapati.vercel.app)
 - **Academic Institutional Email**: `sourishs.chem.ug@jadavpuruniversity.in`
 - **Primary Direct Email**: `sourishsenapati791@gmail.com`
 - **LinkedIn Profile**: [linkedin.com/in/sourish-senapati-0aba921b1](https://www.linkedin.com/in/sourish-senapati-0aba921b1)
