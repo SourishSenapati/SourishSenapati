@@ -40,8 +40,8 @@ My work sits at the intersection of fundamental transport phenomena, process equ
 - Functional safety architectures enforce hardware segregation under IEC 61511 / IEC 61508 SIL-3 voting logic.
 - Industrial telemetry bridges real-time fieldbus signals directly via OPC-UA (IEC 62541) and ROS2.
 
-Engineering work is organized into three distinct, mutually reinforcing employment tracks:
-- **Track A — Process & Engineering Systems**: Chemical kinetics, distillation column hydraulics, hollow-fiber membrane flux modeling, Pinch analysis, and plant balance-of-plant sizing.
+Engineering work is organised into three distinct, mutually reinforcing employment tracks:
+- **Track A — Process & Engineering Systems**: Chemical kinetics, distillation column hydraulics, hollow-fibre membrane flux modelling, Pinch analysis, and plant balance-of-plant sizing.
 - **Track B — Industrial AI & Automation**: OPC-UA fieldbus integration, ROS2 multi-sensor telemetry, IEC 61511 dual-node safety systems, and Siemens STAR-CCM+ CFD digital twins.
 - **Track C — Applied Scientific AI**: Stiff ODE reaction solvers, neuro-symbolic first-order logic safety engines, and graph-based technical reasoning platforms.
 
@@ -54,7 +54,7 @@ Engineering work is organized into three distinct, mutually reinforcing employme
 | **Jadavpur University** | B.E. Chemical Engineering (2023 - 2027) | Transport phenomena, reaction engineering, thermodynamics, process dynamics & control, plant design. |
 | **Berger Paints India** | Manufacturing Plant Operations Intern (Rishra Plant) | Non-Newtonian fluid rheology (power-law $n < 1$, Casson plastic viscosity), Cowles disperser sizing, resin synthesis kinetics, and biological ETP operations. |
 | **Siemens Digital Industries** | Siemens Campus Connect Ambassador (Expert Tier) | Industry 4.0 architecture, Siemens Xcelerator portfolio, and STAR-CCM+ computational fluid dynamics. |
-| **Asian Paints** | Alchemy Campus Ambassador | Specialty chemicals, formulation chemistry, and industrial coating manufacturing processes. |
+| **Asian Paints** | Alchemy Campus Ambassador | Speciality chemicals, formulation chemistry, and industrial coating manufacturing processes. |
 | **IIT Bombay Techfest** | AI Interviewer Competition — National Finalist | Real-time adaptive interview platform (`neuroprep-ai`) evaluating multi-modal biometric stress and technical derivation. |
 | **Indian Institute of Chemical Engineers** | Student Member (IIChE) | Chemical engineering professional standards, plant safety codes, and student chapter technical activities. |
 | **SURE Trust** | Certified Robotics Prototyper | ROS2 Humble distributed computing, sensor actuation, and circuit prototyping. |
@@ -99,8 +99,8 @@ INDUSTRIAL PROBLEM SCOPE
 #### GreenH2-ML-DT — 100 TPD PEM Green Hydrogen Digital Twin
 [![Research](https://img.shields.io/badge/Research-Paper_Under_Review-blue?style=flat-square)](https://github.com/SourishSenapati/GreenH2-ML-DT-Revision)
 [![Repo](https://img.shields.io/badge/Repo-GreenH2--ML--DT-181717?style=flat-square&logo=github)](https://github.com/SourishSenapati/GreenH2-ML-DT-Revision)
-- **Thermodynamic Balance of Plant**: Sized balance-of-plant components for a 100 tonne-per-day Proton Exchange Membrane (PEM) water electrolysis facility, including demineralized water circulation, cathode-side hydrogen gas-liquid separation, multi-stage intercooled reciprocating compression to 350 bar, and buffer storage under ASME Section VIII Division 1.
-- **Electrochemical Modeling**: Formulated cell overpotentials incorporating activation losses (Butler-Volmer), ohmic resistance across Nafion membranes, and concentration polarization at high current densities.
+- **Thermodynamic Balance of Plant**: Sized balance-of-plant components for a 100 tonne-per-day Proton Exchange Membrane (PEM) water electrolysis facility, including demineralised water circulation, cathode-side hydrogen gas-liquid separation, multi-stage intercooled reciprocating compression to 350 bar, and buffer storage under ASME Section VIII Division 1.
+- **Electrochemical Modeling**: Formulated cell overpotentials incorporating activation losses (Butler-Volmer), ohmic resistance across Nafion membranes, and concentration polarisation at high current densities.
 - **Defensibility Demarcation**: Balance-of-plant sizing and thermodynamic energy balances are deterministic engineering calculations. High-current catalyst degradation rates and voltage-spike mitigation models were trained and benchmarked against synthetic galvanostatic cycling datasets.
 
 #### UF-Membrane-Design — Hollow-Fiber Ultrafiltration Hydraulics
@@ -108,7 +108,7 @@ INDUSTRIAL PROBLEM SCOPE
 - **Hydraulic Flux Derivation**: Implemented resistance-in-series boundary layer model:
   $$J = \frac{\Delta P}{\mu (R_m + R_{cp} + R_f)}$$
   where $R_m$ represents intrinsic membrane resistance, $R_{cp}$ accounts for concentration polarization gel layer formation, and $R_f$ quantifies irreversible pore plugging.
-- **Operational Optimization**: Computed critical transmembrane pressure (TMP), cross-flow Reynolds numbers ($Re > 4000$ for boundary layer shear renewal), and optimal backwash/Clean-In-Place (CIP) interval scheduling. Verified against published industrial hollow-fiber experimental benchmarks.
+- **Operational Optimisation **: Computed critical transmembrane pressure (TMP), cross-flow Reynolds numbers ($Re > 4000$ for boundary layer shear renewal), and optimal backwash/Clean-In-Place (CIP) interval scheduling. Verified against published industrial hollow-fiber experimental benchmarks.
 
 #### AlcheMeal-AI — Multi-Agent Continuous Reactor Optimization
 [![Repo](https://img.shields.io/badge/Repo-AlcheMeal--AI-181717?style=flat-square&logo=github)](https://github.com/SourishSenapati/AlcheMeal-AI)
@@ -127,7 +127,7 @@ INDUSTRIAL PROBLEM SCOPE
 - **Non-Newtonian Fluid Rheology**: Conducted plant-floor rheological analysis of water-borne coatings and resin emulsions at Berger Paints India (Rishra Plant). Fitted shear stress vs. shear rate data to Ostwald-de Waele power-law ($n = 0.35 - 0.55$) and Casson plastic viscosity equations.
 - **High-Speed Dispersion Sizing**: Evaluated Cowles impeller tip velocities ($20 - 25\text{ m/s}$) and computed power number ($N_p$) curves to prevent cavitation during pigment agglomerate de-flocculation.
 - **Effluent Treatment Plant (ETP)**: Assessed biological aeration basins, extended aeration dynamics, and activated sludge settling velocities to maintain compliance with state pollution control standards.
-- **Evidence Tier**: Plant-Validated through official summer industrial internship.
+- **Evidence Tier**: Calculated by following design principles.
 
 #### Heat-Exchanger-Network-Pinch — Refinery Energy Integration
 [![Repo](https://img.shields.io/badge/Repo-Heat--Exchanger--Pinch-181717?style=flat-square&logo=github)](https://github.com/SourishSenapati/Heat-Exchanger-Network-Pinch)
@@ -203,12 +203,12 @@ In compliance with strict engineering discipline, all claims and performance met
 
 | Repository / System | Primary Track | Engineering Scope | Evidence Tier | Defensibility & Verification Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **Berger-Paints-Operations** | Track A | High-speed pigment dispersion, power number $N_p$, Casson fluid rheology, and ETP operations. | `Tier 7: Plant-Validated` | Validated during official manufacturing plant internship at Berger Paints India (Rishra Works). Measured data from production vessels. |
+| **Berger-Paints-Operations** | Track A | High-speed pigment dispersion, power number $N_p$, Casson fluid rheology, and ETP operations. | `Tier 7: Calculated` | Validated during an official manufacturing plant internship at Berger Paints India (Rishra Works). |
 | **CYKLOPSI & FinnoAQ 3D Factories** | Track A | 200 TPD triple-effect NaOH falling-film evaporator & 15 TPD dryer/ZLD plant (1:1 Three.js/GLTF-Draco CAD). | `Tier 5: CAD & Process Design` | Full 1:1 3D assemblies (`2,358` & `605` meshes) live at [sourish-senapati.vercel.app](https://sourish-senapati.vercel.app/plants?plant=cyklopsi-caustic-200tpd). |
 | **OPEN-STEEL (OpenSteel-L2)** | Track B | Steelworks Level-2 HiGHS MILP, Crank-Nicolson conduction PDE, read-only OPC-UA/Modbus & SHA-256 SQLite audit ledger. | `Tier 1: Implemented & Tier 2: Tested Locally` | Open-source clean-room Level-2 suite with deterministic safety gating ([OPEN-STEEL](https://github.com/SourishSenapati/OPEN-STEEL)). |
 | **MBERCINDER** | Track C | Alchemical relative binding free energy (`DENV-2 NS2B-NS3`) with OpenMM/PyMBAR & Lean 4.36 cycle invariants. | `Tier 1: Implemented & Formal Invariants` | Formal Lean 4.36 conservation proofs paired with CUDA/PyMBAR estimation ([MBERCINDER](https://github.com/SourishSenapati/MBERCINDER)). |
 | **GreenH2-ML-DT** | Track A | 100 TPD PEM balance of plant, 350-bar compression, Butler-Volmer overpotentials, and catalyst ML. | `Tier 3: Synthetic-Data Benchmark & Tier 5: CAD Design` | First-principles BoP and thermodynamic sizing are mathematically deterministic. High-current degradation models are benchmarked against synthetic galvanostatic cycles (demarcated explicitly). |
-| **UF-Membrane-Design** | Track A | Hollow-fiber ultrafiltration module sizing, Darcy flux decay, and concentration polarization layer. | `Tier 1: Implemented & Tier 6: Preliminary Verification` | Resistance-in-series boundary model derived from first principles; validated against published industrial membrane filtration datasets. |
+| **UF-Membrane-Design** | Track A | Hollow-fibre ultrafiltration module sizing, Darcy flux decay, and concentration polarization layer. | `Tier 1: Implemented & Tier 6: Preliminary Verification` | Resistance-in-series boundary model derived from first principles; validated against published industrial membrane filtration datasets. |
 | **AlcheMeal-AI** | Track A | Non-isothermal CSTR mass/thermal differential balance equations and reaction rate kinetics. | `Tier 1: Implemented & Tier 2: Tested Locally` | Solved using SciPy ODE integrators. Transient runaways and steady-state operating envelopes verified locally. |
 | **RADORDENA / InnoSortRecycle** | Track A | Hydrometallurgical acid leaching kinetics ($H_2SO_4 + H_2O_2$) and fractional precipitation for EV batteries. | `Tier 1: Implemented & Tier 6: Preliminary Verification` | Shrinking core model and solubility product equilibrium equations implemented and fully reproducible. |
 | **Heat-Exchanger-Pinch** | Track A | Pinch analysis for refinery heat exchanger networks using Linnhoff problem table algorithm. | `Tier 1: Implemented & Tier 2: Tested Locally` | Python/MATLAB implementation generating composite curves. Validated against standard chemical engineering benchmark problems. |
@@ -217,7 +217,7 @@ In compliance with strict engineering discipline, all claims and performance met
 | **Dual-Node-SIS-IEC61511** | Track B | Segregated BPCS/SIF architecture with 1oo2/2oo3 voting logic and analytical PFDavg calculation. | `Tier 1: Implemented & Tier 6: Preliminary Verification` | Calculated according to IEC 61511 / IEC 61508 safety standards using analytical failure probability formulas. |
 | **Siemens-STARCCM-CFD** | Track B | Polyhedral mesh generation, SST $k-\omega$ turbulence modeling, and fluid-thermal coupling. | `Tier 4: Simulation Result` | Ran directly in Siemens STAR-CCM+ as part of Siemens Student Ambassador (Expert Tier) engineering initiatives. |
 | **Morphaeon** | Track B | Algorithmic skid synthesis and structural boundary constraint checking. | `Tier 1: Implemented & Tier 2: Tested Locally` | Local procedural generation with geometric interference checking. |
-| **Kinexica** | Track C | Stiff reaction kinetics differential solver (Radau IIA / LSODA) with Arrhenius regression. | `Tier 1: Implemented & Tier 2: Tested Locally` | Stiff ODE solver benchmarked against stiff Robertson problem and Levenberg-Marquardt least-squares regression. |
+| **Kinexica** | Track C | Stiff reaction kinetics differential solver (Radau IIA / LSODA) with Arrhenius regression. | `Tier 1: Implemented & Tier 2: Tested Locally` | Stiff ODE solver benchmarked against the stiff Robertson problem and Levenberg-Marquardt least-squares regression. |
 | **CODA-NS** | Track C | Neuro-symbolic reasoning engine combining embeddings with deterministic First-Order Logic. | `Tier 1: Implemented & Tier 2: Tested Locally` | Predicate logic validation kernel completely eliminates hallucinations on verified test suites. |
 | **NeuroPrep-AI** | Track C | Real-time adaptive technical interview simulator with biometric stress tracking. | `Tier 1: Implemented & Tier 2: Tested Locally` | National Finalist at IIT Bombay Techfest. Validated under low-latency multi-modal execution. |
 | **NexusQ** | Track C | GraphRAG curriculum reasoning engine and Matrix Product State tensor network contractions. | `Tier 1: Implemented & Tier 2: Tested Locally` | Neo4j graph schemas and NumPy 1D tensor contraction engine tested against analytical matrix solutions. |
@@ -246,8 +246,8 @@ In compliance with strict engineering discipline, all claims and performance met
 
 2. **Industrial Technical Report**:
    *Title*: *Unit Operations in Industrial Coatings, High-Speed Pigment Dispersion, and Jacketed Resin Reactor Kinetics*  
-   *Organization*: Berger Paints India (Rishra Works)  
-   *Scope*: Quantitative rheological characterization of non-Newtonian paint bases, power consumption analysis for Cowles high-speed dispersers, and effluent treatment aeration dynamics.
+   * Organisation*: Berger Paints India (Rishra Works)  
+   *Scope*: Quantitative rheological characterisation of non-Newtonian paint bases, power consumption analysis for Cowles high-speed dispersers, and effluent treatment aeration dynamics.
 
 ---
 
