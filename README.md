@@ -16,7 +16,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sourish_Senapati-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sourish-senapati-0aba921b1)
 [![Email JU](https://img.shields.io/badge/Academic_Email-JU_Chemical-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sourishs.chem.ug@jadavpuruniversity.in)
 [![Personal Email](https://img.shields.io/badge/Direct_Email-sourishsenapati791%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sourishsenapati791@gmail.com)
-[![GitHub Repos](https://img.shields.io/badge/GitHub-36_Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SourishSenapati?tab=repositories)
+[![GitHub Repos](https://img.shields.io/badge/GitHub-41_Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SourishSenapati?tab=repositories)
+[![90-Day Evaluation License](https://img.shields.io/badge/Enterprise_Eval-90--Day_Free_Testing-0F4C81?style=flat-square)](https://github.com/SourishSenapati/SourishSenapati/blob/main/EVALUATION-LICENSE-90D.md)
 
 </div>
 
@@ -27,6 +28,21 @@
 **Live Interactive 1:1 3D Chemical Complexes & Engineering Solvers:** [sourish-senapati.vercel.app](https://sourish-senapati.vercel.app)
 
 </div>
+
+---
+
+## Live 1:1 3D Plants, Browser CFD & 90-Day Enterprise Evaluation
+
+> **90-Day Non-Commercial Testing License:** Engineering leaders, plant teams, and researchers worldwide may test and benchmark the source-available solver suites (`ADVEKT`, `OpenSteel-L2`, `ReliaGraph v2.0`, `CYKLOPSI-200`, `FINNOAQ-15T`) **free for 90 calendar days** on internal shadow datasets. **No commercial production deployment or monetization** without a commercial license — see [EVALUATION-LICENSE-90D.md](https://github.com/SourishSenapati/SourishSenapati/blob/main/EVALUATION-LICENSE-90D.md) or write to `sourishsenapati791@gmail.com`.
+
+| Flagship System | Scope & Verified Evidence | Direct Launch |
+| :--- | :--- | :--- |
+| **14 Complete 1:1 3D Plants** | `CYKLOPSI-200` (2,358 SolidWorks B-Rep bodies, `SE = 2.315`, `0.0000 mm` interference), `100 TPD PEM H2`, `15 TPD ZLD`, `CT2` refineries | [Explore 3D Twins](https://sourish-senapati.vercel.app/plants) · [`VIRTUAL-PLANT`](https://github.com/SourishSenapati/VIRTUAL-PLANT) |
+| **2D Navier-Stokes CFD Lab** | Live browser FVM baffle solver, Lockhart-Martinelli two-phase dP, Crank-Nicolson PDE + `2.8M`-cell STAR-CCM+ `y+ < 3.8` (`-18.6% dP`) | [Open CFD Lab](https://sourish-senapati.vercel.app/cfd) |
+| **ReliaGraph v2.0 & Workbenches** | `154 KB` zero-dependency offline HTML (`file://`), ASME `t_min`, Bayesian NIG RUL, Edmonds-Karp RBD, Pinch & Fair flooding (`18/18` tests) | [Run in Browser](https://sourish-senapati.vercel.app/workbenches) |
+| **ADVEKT Process Toolkit** | 60 MCP tools & 21 CLIs: Peng-Robinson EOS, TEMA shell/tube rating, Colebrook hydraulics, API 521 flare sizing | [`ADVEKT`](https://github.com/SourishSenapati/ADVEKT) |
+| **OpenSteel-L2 v2.0** | 8 clean-room HiGHS MILP steelworks models + Crank-Nicolson PDE behind read-only `FC 0x03/0x04` Modbus/OPC-UA OT gates | [`OPEN-STEEL`](https://github.com/SourishSenapati/OPEN-STEEL) |
+| **MBERCinder (Alchemistry 2027)** | Explicit-solvent RBFE (OpenMM, HREX+REST2, PyMBAR, `470` trajectories, Kendall `tau = 0.9930`) + `34/34` Lean `4.36.0` proofs (`0 sorry`) | [`MBERCINDER`](https://github.com/SourishSenapati/MBERCINDER) |
 
 ---
 
@@ -108,7 +124,7 @@ INDUSTRIAL PROBLEM SCOPE
 - **Hydraulic Flux Derivation**: Implemented resistance-in-series boundary layer model:
   $$J = \frac{\Delta P}{\mu (R_m + R_{cp} + R_f)}$$
   where $R_m$ represents intrinsic membrane resistance, $R_{cp}$ accounts for concentration polarization gel layer formation, and $R_f$ quantifies irreversible pore plugging.
-- **Operational Optimisation **: Computed critical transmembrane pressure (TMP), cross-flow Reynolds numbers ($Re > 4000$ for boundary layer shear renewal), and optimal backwash/Clean-In-Place (CIP) interval scheduling. Verified against published industrial hollow-fiber experimental benchmarks.
+- **Operational Optimisation**: Computed critical transmembrane pressure (TMP), cross-flow Reynolds numbers ($Re > 4000$ for boundary layer shear renewal), and optimal backwash/Clean-In-Place (CIP) interval scheduling. Verified against published industrial hollow-fiber experimental benchmarks.
 
 #### AlcheMeal-AI — Multi-Agent Continuous Reactor Optimization
 [![Repo](https://img.shields.io/badge/Repo-AlcheMeal--AI-181717?style=flat-square&logo=github)](https://github.com/SourishSenapati/AlcheMeal-AI)
@@ -238,7 +254,7 @@ In compliance with strict engineering discipline, all claims and performance met
 
 ## Publications & Industrial Technical Reports
 
-1. **Academic Research Paper (Under Review)**:
+1. **Published Conference Paper (ACMS-2026 OP-112)**:
    *Title*: *Machine Learning for Predicting Catalyst Efficiency in Green Hydrogen Production, Predictive Maintenance, Fault Detection, and Mitigation*  
    *Authors*: Sourish Senapati and Srestha Biswas  
    *Affiliation*: Department of Chemical Engineering, Jadavpur University  
@@ -246,7 +262,7 @@ In compliance with strict engineering discipline, all claims and performance met
 
 2. **Industrial Technical Report**:
    *Title*: *Unit Operations in Industrial Coatings, High-Speed Pigment Dispersion, and Jacketed Resin Reactor Kinetics*  
-   * Organisation*: Berger Paints India (Rishra Works)  
+   *Organization*: Berger Paints India (Rishra Works)  
    *Scope*: Quantitative rheological characterisation of non-Newtonian paint bases, power consumption analysis for Cowles high-speed dispersers, and effluent treatment aeration dynamics.
 
 ---
